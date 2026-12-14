@@ -1,21 +1,6 @@
 OpportunityID,Agency,Title,Deadline,Posted,AdditionalInfoURL,IsNew
-364330,Advanced Research Projects Agency Energy ,Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER),2027-02-02,2026-12-02,https://exchange.energy.gov/,TRUE
-364229,Geological Survey,Cooperative Agreement for affiliated Partner with Chesapeake Watershed Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364229,FALSE
-364228,Geological Survey,Cooperative Agreement for affiliated Partner with Great Basin Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364228,FALSE
-364230,Geological Survey,Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364230,FALSE
-364227,Geological Survey,Cooperative Agreement for affiliated Partner with Great Lakes Northern Forest Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364227,FALSE
-364226,Geological Survey,Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364226,FALSE
-364237,Geological Survey,Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364237,FALSE
-364236,Geological Survey,Cooperative Agreement for affiliated Partner with Hawai-Pacific Islands (HPI) Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364236,FALSE
-364239,Geological Survey,Cooperative Agreement for affiliated Partner with Alaska Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364239,FALSE
-364238,Geological Survey,Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364238,FALSE
-364233,Geological Survey,Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364233,FALSE
-364235,Geological Survey,Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364235,FALSE
-364234,Geological Survey,Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit,2026-12-07,2026-11-05,https://www.grants.gov/search-results-detail/364234,FALSE
-361418,Forest Service,Great Lakes Restoration Initiative: Community Forest and Open Space Conservation Program,2026-12-08,2026-07-22,https://www.grants.gov/search-results-detail/361418,FALSE
-364087,Department of Education,"Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Transformative Research in Special Education, Assistance Listing Number (ALN) 84.324T",2026-12-11,2026-10-16,https://ies.ed.gov/sites/default/files/ncser/document/2026/10/FY2027_324T.pdf,FALSE
-364086,Department of Education,"Institute of Education Sciences (IES): National Center on Education Research (NCER): From Seedlings to Scale, Assistance Listing Number (ALN) 84.305J",2026-12-11,2026-10-16,https://ies.ed.gov/sites/default/files/ncer/document/2026/10/FY2027_305J.pdf,FALSE
-364125,Environmental Protection Agency,Southeast New England Program (SNEP) Innovative Restoration Grants,2026-12-11,2026-10-20,https://www.grants.gov/search-results-detail/364125,FALSE
+362846,Bureau of Justice Assistance,BJA FY 2026 Invited to Apply -Byrne Discretionary Community Project Grants/Byrne Discretionary Grants Program,2027-01-05,2026-06-17,https://bja.ojp.gov/funding/opportunities/o-bja-2026-172640,TRUE
+364383,DOC NOAA - ERA Production,National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027,2027-02-12,2026-12-11,https://www.grants.gov/search-results-detail/364383,TRUE
 302271,U.S. National Science Foundation,Statistics,2026-12-15,2018-03-29,http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5556,FALSE
 361896,U.S. National Science Foundation,"Arctic Doctoral Dissertation Research Improvement Grants (Arctic DDRIG)  Arctic Social Sciences, Arctic System Sciences, and Arctic Observing Network (DDRIG)",2026-12-15,2026-04-14,http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf20597,FALSE
 364288,Geological Survey,Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit,2026-12-18,2026-11-18,https://www.grants.gov/search-results-detail/364288,FALSE
@@ -28,7 +13,6 @@ OpportunityID,Agency,Title,Deadline,Posted,AdditionalInfoURL,IsNew
 359996,NASA Headquarters,ROSES 2025: A.4 Rapid Response and Novel Research in Earth Science,2026-12-31,2025-07-11,https://nspires.nasaprs.com/external/solicitations/summary.do?solId={F2C85D95-15CF-AB33-C8A7-2BF14ADA5A8A}&amp;path=&amp;method=init,FALSE
 360205,National Institute of Food and Agriculture,Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program,2026-12-31,2025-08-01,https://www.nifa.usda.gov/grants/funding-opportunities/agriculture-food-research-initiative-foundational-applied-science,FALSE
 361169,National Institute of Food and Agriculture,Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development,2026-12-31,2026-01-20,https://www.nifa.usda.gov/grants/funding-opportunities/agriculture-food-research-initiative-education-workforce-development,FALSE
-356605,Office of Naval Research,FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology,2026-12-31,2024-10-01,https://www.onr.navy.mil/work-with-us/funding-opportunities,FALSE
 364231,Geological Survey,Cooperative Agreement for affiliated Partner with Gulf Coast Cooperative Ecosystem Studies Unit,2027-01-05,2026-11-05,https://www.grants.gov/search-results-detail/364231,FALSE
 364305,Geological Survey,Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit,2027-01-08,2026-11-24,https://www.grants.gov/search-results-detail/364305,FALSE
 344715,U.S. National Science Foundation,Oceanographic Facilities and Equipment Support,2027-01-11,2022-12-01,http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf23525,FALSE
@@ -42,6 +26,7 @@ OpportunityID,Agency,Title,Deadline,Posted,AdditionalInfoURL,IsNew
 364144,Forest Service,Landscape Scale Restoration Grant Program for Non-Federal Lands,2027-01-26,2026-10-28,https://www.fs.usda.gov/managing-land/private-land/landscape-scale-restoration,FALSE
 363789,NASA Headquarters,ROSES 2025: A.17 Hydrosphere,2027-01-28,2026-09-02,https://solicitation.nasaprs.com/NNH25ZDA001N-HYDRO,FALSE
 314743,U.S. National Science Foundation,"Methodology, Measurement, and Statistics (MMS)",2027-01-28,2019-04-10,http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf19575,FALSE
+364330,Advanced Research Projects Agency Energy ,Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER),2027-02-02,2026-12-02,https://exchange.energy.gov/,FALSE
 364221,NASA Headquarters,ROSES 2025:  D.10 Astrophysics Theory,2027-02-03,2026-11-05,https://solicitation.nasaprs.com/NNH25ZDA001N-ATP,FALSE
 364039,NASA Headquarters,ROSES 2025: B.8 Heliophysics Spaceflight Science Foundations,2027-02-05,2026-10-08,https://solicitation.nasaprs.com/NNH25ZDA001N-SSF,FALSE
 364160,DOC NOAA - ERA Production,Climate Program Office FY 2027 - Super Intelligence/Machine Learning Innovation to Advance NOAA&apos;s Earth System Science and Support Hazard Resilience,2027-02-09,2026-10-27,https://docs.google.com/forms/d/1TXMarQwN5Va627cAfmI3Z0muWF1iUn_qYHH3daeUNGQ/viewform?edit_requested=true,FALSE
@@ -53,6 +38,7 @@ OpportunityID,Agency,Title,Deadline,Posted,AdditionalInfoURL,IsNew
 364255,U.S. National Science Foundation,"Small Business Innovation Research / Small Business Technology Transfer Phase I, Phase II, Fast-Track Programs: Developing Deep Technologies that Advance U.S. Competitiveness and Security",2027-03-04,2026-11-12,http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26510,FALSE
 364032,NASA Headquarters,ROSES 2025: B.7 The Heliophysics Low-Cost Access to Space,2027-03-16,2026-10-07,https://solicitation.nasaprs.com/NNH25ZDA001N-LCAS,FALSE
 364304,NASA Headquarters,ROSES 2025: E.3 Space Biology: Research Studies,2027-03-19,2026-11-24,https://solicitation.nasaprs.com/NNH25ZDA001N-SBR,FALSE
+356605,Office of Naval Research,FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology,2027-03-31,2024-10-01,https://www.onr.navy.mil/work-with-us/funding-opportunities,FALSE
 363530,Air Force Office of Scientific Research,FY26 DEFENSE ESTABLISHED PROGRAM TO STIMULATE COMPETITIVE RESEARCH (DEPSCoR) CAPACITY BUILDING (CB),2027-04-05,2026-08-10,https://www.grants.gov/,FALSE
 361238,U.S. National Science Foundation,Artificial Intelligence and Cybersecurity Education Innovation and Scholarship for Service (CyberAI SFS),2027-04-05,2026-02-04,http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26503,FALSE
 364302,NASA Headquarters,ROSES 2025: B.9 Heliophysics Flight Opportunities in Research and Technology,2027-06-25,2026-11-23,https://solicitation.nasaprs.com/NNH25ZDA001N-HFORT,FALSE
@@ -67,7 +53,7 @@ OpportunityID,Agency,Title,Deadline,Posted,AdditionalInfoURL,IsNew
 364099,DOC NOAA - ERA Production,"FY 2027 &#8211; 2029 Broad Agency Announcement (BAA), National Marine Fisheries Service",2028-09-30,2026-10-16,https://www.grants.gov/search-results-detail/364099,FALSE
 364142,DOC NOAA - ERA Production,"FY 2026 - 2028 Broad Agency Announcement (BAA), National Ocean Service",2028-09-30,2026-10-29,https://www.grants.gov/search-results-detail/364142,FALSE
 364130,DOC NOAA - ERA Production,"FY 2027 - 2029 Broad Agency Announcement (BAA), Oceanic and Atmospheric Research (OAR)",2029-09-30,2026-10-20,https://www.grants.gov/search-results-detail/364130,FALSE
-363684,U.S. National Science Foundation,"Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",2076-10-27,2026-08-21,http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26516,FALSE
+363684,U.S. National Science Foundation,"Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",2076-12-07,2026-08-21,http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26516,FALSE
 NA,NOAA Fisheries,Species Recovery Grants to States [Spring (Mar-May)],NA,NA,https://www.fisheries.noaa.gov/grant/species-recovery-grants-states,FALSE
 NA,NOAA Fisheries,Saltonstall-Kennedy Grant Program [Fall (Sep-Nov)],NA,NA,https://www.fisheries.noaa.gov/grant/saltonstall-kennedy-grant-program,FALSE
 NA,NOAA Fisheries,John H. Prescott Marine Mammal Rescue Assistance Grant [Spring (Mar-May)],NA,NA,https://www.fisheries.noaa.gov/grant/john-h-prescott-marine-mammal-rescue-assistance-grant-program,FALSE
