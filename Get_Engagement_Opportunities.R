@@ -181,6 +181,9 @@ gather_federal_register_items <- function(target_agencies, since_date) {
       docs |>
         ensure_cols(c("title", "abstract", "html_url", "publication_date",
                        "comments_close_on", "document_number")) |>
+        # A column that is null for every notice comes back as logical NA, which
+        # replace_na(x, "") rejects -- coerce to character first.
+        mutate(across(c(title, abstract), as.character)) |>
         mutate(text = str_c(replace_na(title, ""), " ", replace_na(abstract, ""))) |>
         rowwise() |>
         mutate(cat_hits = list(classify_text(text, category_patterns))) |>
@@ -518,7 +521,19 @@ nas_items <- tryCatch(fetch_nas_event_items(),
 csv_file <- file.path(here::here(), "GMRI_Engagement_Opportunities.csv")
 prev_df  <- if (file.exists(csv_file)) read_csv(csv_file, show_col_types = FALSE) else tibble()
 
-out <- bind_rows(fr_items, sam_items, nsf_items, nas_items) |>
+# Zero-row template so the columns below always exist, even in a week when
+# every source comes back empty.
+empty_items <- tibble(
+  Agency            = character(),
+  Title             = character(),
+  Deadline          = as.Date(character()),
+  Posted            = as.Date(character()),
+  AdditionalInfoURL = character(),
+  Categories        = character(),
+  OpportunityID     = character()
+)
+
+out <- bind_rows(empty_items, fr_items, sam_items, nsf_items, nas_items) |>
   mutate(
     Title    = replace_na(Title, ""),
     Deadline = as.Date(Deadline),

@@ -36,7 +36,7 @@ items <- readr::read_csv(csv_path, show_col_types = FALSE) |>
   mutate(
     Deadline = as.Date(Deadline),
     Posted   = as.Date(Posted),
-    IsNew    = replace_na(IsNew, FALSE)
+    IsNew    = replace_na(as.logical(IsNew), FALSE)
   ) |>
   filter(is.na(Deadline) | Deadline >= Sys.Date())
 
@@ -65,9 +65,9 @@ if (!has_new) {
   items_out <- bind_rows(no_new_row, break_row, items_out)
 } else {
   items_out <- bind_rows(
-    items_out[1:(break_index - 1), ],
+    slice_head(items_out, n = break_index - 1),
     break_row,
-    items_out[break_index:nrow(items_out), ]
+    slice_tail(items_out, n = nrow(items_out) - (break_index - 1))
   )
 }
 ```
